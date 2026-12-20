@@ -1,0 +1,536 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2320" width="1200" height="2320">
+  <defs>
+    <linearGradient id="masterBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06000d"/>
+      <stop offset="25%" stop-color="#0d001a"/>
+      <stop offset="50%" stop-color="#140028"/>
+      <stop offset="75%" stop-color="#0d001a"/>
+      <stop offset="100%" stop-color="#06000d"/>
+    </linearGradient>
+    <radialGradient id="bhGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="18%" stop-color="#000000"/>
+      <stop offset="24%" stop-color="#e0aaff"/>
+      <stop offset="32%" stop-color="#9d4edd"/>
+      <stop offset="55%" stop-color="#5a189a" stop-opacity="0.65"/>
+      <stop offset="85%" stop-color="#240046" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#06000d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neonText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c77dff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#9d4edd"/>
+    </linearGradient>
+    <linearGradient id="cardFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0033"/>
+      <stop offset="100%" stop-color="#0b0014"/>
+    </linearGradient>
+    <linearGradient id="neonBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0aaff"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#5a189a"/>
+    </linearGradient>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d001a" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#7b2cbf"/>
+      <stop offset="50%" stop-color="#e0aaff"/>
+      <stop offset="65%" stop-color="#7b2cbf"/>
+      <stop offset="100%" stop-color="#0d001a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="strongGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur1"/>
+      <feGaussianBlur stdDeviation="4" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Unified Continuous Canvas -->
+  <rect x="2" y="2" width="1196" height="2316" rx="26" fill="url(#masterBg)" stroke="url(#neonBorder)" stroke-width="3"/>
+
+  <!-- Cosmic Stars Scattered Across Entire Canvas -->
+  <g fill="#e0aaff" opacity="0.65">
+    <circle cx="80" cy="45" r="1.5"/><circle cx="190" cy="210" r="2"/><circle cx="310" cy="60" r="1.3"/>
+    <circle cx="920" cy="55" r="1.8"/><circle cx="1070" cy="190" r="1.5"/><circle cx="1130" cy="80" r="1.2"/>
+    <circle cx="60" cy="650" r="1.5"/><circle cx="1145" cy="700" r="1.8"/><circle cx="50" cy="1150" r="2"/>
+    <circle cx="1150" cy="1150" r="2"/><circle cx="110" cy="1260" r="1.5"/><circle cx="1090" cy="1380" r="1.8"/>
+    <circle cx="240" cy="1210" r="1.2"/><circle cx="950" cy="1220" r="1.4"/><circle cx="65" cy="1820" r="1.6"/>
+    <circle cx="1140" cy="1840" r="1.5"/><circle cx="180" cy="2250" r="1.8"/><circle cx="1020" cy="2260" r="1.5"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- TOP HALF: ENGLISH VERSION                                             -->
+  <!-- ===================================================================== -->
+
+  <!-- English Header Blackhole -->
+  <g transform="translate(0, 10)">
+    <ellipse cx="600" cy="155" rx="460" ry="66" fill="none" stroke="#5a189a" stroke-width="1.5" stroke-dasharray="14 8" opacity="0.6"/>
+    <ellipse cx="600" cy="155" rx="340" ry="46" fill="none" stroke="#9d4edd" stroke-width="2" opacity="0.85" filter="url(#glow)"/>
+    <ellipse cx="600" cy="155" rx="230" ry="30" fill="none" stroke="#e0aaff" stroke-width="2.5" filter="url(#glow)"/>
+    <circle cx="600" cy="155" r="135" fill="url(#bhGlow)"/>
+    <circle cx="600" cy="155" r="54" fill="#000000" stroke="#c77dff" stroke-width="3" filter="url(#strongGlow)"/>
+    <path d="M 370 155 A 230 30 0 0 0 830 155" fill="none" stroke="#e0aaff" stroke-width="3" filter="url(#glow)"/>
+
+    <text x="600" y="96" text-anchor="middle" font-family="'Segoe UI', Tahoma, sans-serif" font-size="64" font-weight="900" letter-spacing="14" fill="url(#neonText)" filter="url(#strongGlow)">
+      𓄂 ZENON 𓆃
+    </text>
+
+    <rect x="360" y="226" width="480" height="32" rx="16" fill="#10002b" fill-opacity="0.9" stroke="#9d4edd" stroke-width="1.5"/>
+    <text x="600" y="247" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="3" fill="#e0aaff">
+      EVENT HORIZON // FARES KHALIL AHMED
+    </text>
+
+    <!-- Corner Brackets -->
+    <path d="M 24 46 L 24 16 L 54 16" fill="none" stroke="#c77dff" stroke-width="3"/>
+    <path d="M 1146 16 L 1176 16 L 1176 46" fill="none" stroke="#c77dff" stroke-width="3"/>
+  </g>
+
+  <!-- English Identity & Engineering Cards (Directly Connected Below Header) -->
+  <g transform="translate(0, 305)">
+    <!-- Left Card: Personal Dossier -->
+    <rect x="24" y="0" width="564" height="340" rx="18" fill="url(#cardFill)" stroke="url(#neonBorder)" stroke-width="2.2"/>
+    <path d="M 24 18 Q 24 0 42 0 L 570 0 Q 588 0 588 18 L 588 52 L 24 52 Z" fill="#240046"/>
+    <line x1="24" y1="52" x2="588" y2="52" stroke="#9d4edd" stroke-width="2"/>
+    <text x="48" y="34" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="bold" fill="#e0aaff" filter="url(#glow)">
+      🪪 01 // PERSONAL DOSSIER
+    </text>
+    <g font-family="'Segoe UI', sans-serif" font-size="16" fill="#f3d5ff">
+      <text x="48" y="90"><tspan fill="#c77dff" font-weight="bold">👤 Full Name:</tspan> Fares Khalil Ahmed</text>
+      <text x="48" y="127"><tspan fill="#c77dff" font-weight="bold">𓄂 Alias:</tspan> Zenon (zenon 90 ®)</text>
+      <text x="48" y="164"><tspan fill="#c77dff" font-weight="bold">🇪🇬 Nationality:</tspan> Egyptian</text>
+      <text x="48" y="201"><tspan fill="#c77dff" font-weight="bold">🎂 Birthday:</tspan> February 14, 2010 (Valentine's Day)</text>
+      <text x="48" y="238"><tspan fill="#c77dff" font-weight="bold">⏳ Age:</tspan> 17 Years Old</text>
+      <text x="48" y="275"><tspan fill="#c77dff" font-weight="bold">🎓 Education:</tspan> 2nd Year Baccalaureate</text>
+      <text x="48" y="312"><tspan fill="#c77dff" font-weight="bold">💜 Status:</tspan> In a Relationship</text>
+    </g>
+
+    <!-- Right Card: Engineering Domains -->
+    <rect x="612" y="0" width="564" height="340" rx="18" fill="url(#cardFill)" stroke="url(#neonBorder)" stroke-width="2.2"/>
+    <path d="M 612 18 Q 612 0 630 0 L 1158 0 Q 1176 0 1176 18 L 1176 52 L 612 52 Z" fill="#240046"/>
+    <line x1="612" y1="52" x2="1176" y2="52" stroke="#9d4edd" stroke-width="2"/>
+    <text x="636" y="34" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="bold" fill="#e0aaff" filter="url(#glow)">
+      🚀 02 // CORE ENGINEERING DOMAINS
+    </text>
+    <g font-family="'Segoe UI', sans-serif" font-size="16" fill="#f3d5ff">
+      <text x="636" y="94"><tspan fill="#c77dff" font-weight="bold">📱 Apps:</tspan> Android &amp; Windows App Developer</text>
+      <text x="636" y="138"><tspan fill="#c77dff" font-weight="bold">🤖 Bots:</tspan> WhatsApp, Telegram &amp; Discord Bots</text>
+      <text x="636" y="182"><tspan fill="#c77dff" font-weight="bold">🌐 Web:</tspan> Full-Stack &amp; Modern Web Platforms</text>
+      <text x="636" y="226"><tspan fill="#c77dff" font-weight="bold">🧠 AI:</tspan> Custom Artificial Intelligence Model Creator</text>
+      <text x="636" y="270"><tspan fill="#c77dff" font-weight="bold">🌍 Spoken Languages:</tspan> Arabic, English, Russian, Japanese</text>
+      <text x="636" y="312"><tspan fill="#9d4edd" font-weight="bold">🔗 Official Site:</tspan> https://zenon90.github.io</text>
+    </g>
+  </g>
+
+  <!-- English 21 Programming Languages Card (Directly Connected Below) -->
+  <g>
+    <rect x="24" y="670" width="1152" height="335" rx="18" fill="#090014" stroke="url(#neonBorder)" stroke-width="2.2"/>
+    <path d="M 24 688 Q 24 670 42 670 L 1158 670 Q 1176 670 1176 688 L 1176 722 L 24 722 Z" fill="#240046"/>
+    <line x1="24" y1="722" x2="1176" y2="722" stroke="#c77dff" stroke-width="2"/>
+    <text x="48" y="704" font-family="'Segoe UI', sans-serif" font-size="19" font-weight="bold" fill="#e0aaff" filter="url(#glow)">
+      🔮 03 // THE 21 PROGRAMMING LANGUAGES ARSENAL
+    </text>
+    <text x="1152" y="704" text-anchor="end" font-family="monospace" font-size="14" font-weight="bold" fill="#c77dff">
+      [21/21 MASTERED]
+    </text>
+    
+        <g transform="translate(40, 745)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">01</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">JavaScript</text>
+        </g>
+        <g transform="translate(208, 745)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">02</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Golang</text>
+        </g>
+        <g transform="translate(376, 745)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">03</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">MATLAB</text>
+        </g>
+        <g transform="translate(544, 745)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">04</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Python</text>
+        </g>
+        <g transform="translate(712, 745)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">05</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Flutter</text>
+        </g>
+        <g transform="translate(880, 745)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">06</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Kotlin</text>
+        </g>
+        <g transform="translate(1048, 745)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">07</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">HTML</text>
+        </g>
+        <g transform="translate(40, 829)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">08</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Ruby</text>
+        </g>
+        <g transform="translate(208, 829)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">09</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Swift</text>
+        </g>
+        <g transform="translate(376, 829)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">10</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Bash</text>
+        </g>
+        <g transform="translate(544, 829)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">11</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Rust</text>
+        </g>
+        <g transform="translate(712, 829)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">12</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Java</text>
+        </g>
+        <g transform="translate(880, 829)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">13</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Dart</text>
+        </g>
+        <g transform="translate(1048, 829)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">14</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">PHP</text>
+        </g>
+        <g transform="translate(40, 913)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">15</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">SQL</text>
+        </g>
+        <g transform="translate(208, 913)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">16</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">C++</text>
+        </g>
+        <g transform="translate(376, 913)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">17</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">CSS</text>
+        </g>
+        <g transform="translate(544, 913)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">18</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">C#</text>
+        </g>
+        <g transform="translate(712, 913)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">19</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">C</text>
+        </g>
+        <g transform="translate(880, 913)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">20</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">R</text>
+        </g>
+        <g transform="translate(1048, 913)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">21</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Lua</text>
+        </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CENTER SINGULARITY DIVIDER                                            -->
+  <!-- ===================================================================== -->
+  <g transform="translate(0, 1080)">
+    <line x1="40" y1="0" x2="1160" y2="0" stroke="url(#divGrad)" stroke-width="3" filter="url(#glow)"/>
+    <ellipse cx="600" cy="0" rx="115" ry="20" fill="none" stroke="#9d4edd" stroke-width="2.2" filter="url(#glow)"/>
+    <circle cx="600" cy="0" r="28" fill="#000000" stroke="#e0aaff" stroke-width="3" filter="url(#strongGlow)"/>
+    <path d="M 485 0 A 115 20 0 0 0 715 0" fill="none" stroke="#e0aaff" stroke-width="2.5"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM HALF: ARABIC VERSION (IDENTICAL STRUCTURE)                     -->
+  <!-- ===================================================================== -->
+
+  <!-- Arabic Header Blackhole -->
+  <g transform="translate(0, 1160)">
+    <ellipse cx="600" cy="155" rx="460" ry="66" fill="none" stroke="#5a189a" stroke-width="1.5" stroke-dasharray="14 8" opacity="0.6"/>
+    <ellipse cx="600" cy="155" rx="340" ry="46" fill="none" stroke="#9d4edd" stroke-width="2" opacity="0.85" filter="url(#glow)"/>
+    <ellipse cx="600" cy="155" rx="230" ry="30" fill="none" stroke="#e0aaff" stroke-width="2.5" filter="url(#glow)"/>
+    <circle cx="600" cy="155" r="135" fill="url(#bhGlow)"/>
+    <circle cx="600" cy="155" r="54" fill="#000000" stroke="#c77dff" stroke-width="3" filter="url(#strongGlow)"/>
+    <path d="M 370 155 A 230 30 0 0 0 830 155" fill="none" stroke="#e0aaff" stroke-width="3" filter="url(#glow)"/>
+
+    <text x="600" y="96" text-anchor="middle" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="60" font-weight="900" fill="url(#neonText)" filter="url(#strongGlow)">
+      𓄂 زينون | ZENON 𓆃
+    </text>
+
+    <rect x="350" y="226" width="500" height="34" rx="17" fill="#10002b" fill-opacity="0.9" stroke="#9d4edd" stroke-width="1.5"/>
+    <text x="600" y="249" text-anchor="middle" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" font-weight="bold" fill="#e0aaff">
+      أفق الحدث البرمجي // فارس خليل أحمد
+    </text>
+  </g>
+
+  <!-- Arabic Identity & Engineering Cards (Directly Connected Below Header) -->
+  <g transform="translate(0, 1455)">
+    <!-- Right Card (Primary in RTL): Personal Dossier -->
+    <rect x="612" y="0" width="564" height="340" rx="18" fill="url(#cardFill)" stroke="url(#neonBorder)" stroke-width="2.2"/>
+    <path d="M 612 18 Q 612 0 630 0 L 1158 0 Q 1176 0 1176 18 L 1176 52 L 612 52 Z" fill="#240046"/>
+    <line x1="612" y1="52" x2="1176" y2="52" stroke="#9d4edd" stroke-width="2"/>
+    <text x="1152" y="34" text-anchor="end" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="19" font-weight="bold" fill="#e0aaff" filter="url(#glow)">
+      🪪 01 // بطاقة الهوية الشخصية
+    </text>
+    <g text-anchor="end" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" fill="#f3d5ff">
+      <text x="1152" y="90"><tspan fill="#c77dff" font-weight="bold">👤 الاسم الكامل:</tspan> فارس خليل أحمد</text>
+      <text x="1152" y="127"><tspan fill="#c77dff" font-weight="bold">𓄂 اللقب البرمجي:</tspan> Zenon (zenon 90 ®)</text>
+      <text x="1152" y="164"><tspan fill="#c77dff" font-weight="bold">🇪🇬 الجنسية:</tspan> مصري</text>
+      <text x="1152" y="201"><tspan fill="#c77dff" font-weight="bold">🎂 تاريخ الميلاد:</tspan> 2010/02/14 (عيد الحب 2010)</text>
+      <text x="1152" y="238"><tspan fill="#c77dff" font-weight="bold">⏳ العمر:</tspan> 17 عاماً</text>
+      <text x="1152" y="275"><tspan fill="#c77dff" font-weight="bold">🎓 المرحلة الدراسية:</tspan> الصف الثاني البكالوري</text>
+      <text x="1152" y="312"><tspan fill="#c77dff" font-weight="bold">💜 الحالة الاجتماعية:</tspan> مرتبط</text>
+    </g>
+
+    <!-- Left Card (Secondary in RTL): Engineering Domains -->
+    <rect x="24" y="0" width="564" height="340" rx="18" fill="url(#cardFill)" stroke="url(#neonBorder)" stroke-width="2.2"/>
+    <path d="M 24 18 Q 24 0 42 0 L 570 0 Q 588 0 588 18 L 588 52 L 24 52 Z" fill="#240046"/>
+    <line x1="24" y1="52" x2="588" y2="52" stroke="#9d4edd" stroke-width="2"/>
+    <text x="564" y="34" text-anchor="end" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="19" font-weight="bold" fill="#e0aaff" filter="url(#glow)">
+      🚀 02 // التخصصات والخبرات التقنية
+    </text>
+    <g text-anchor="end" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" fill="#f3d5ff">
+      <text x="564" y="94"><tspan fill="#c77dff" font-weight="bold">📱 التطبيقات:</tspan> مطور تطبيقات أندرويد وويندوز</text>
+      <text x="564" y="138"><tspan fill="#c77dff" font-weight="bold">🤖 البوتات:</tspan> برمجة بوتات واتساب وتليجرام وديسكورد</text>
+      <text x="564" y="182"><tspan fill="#c77dff" font-weight="bold">🌐 الويب:</tspan> تصميم وبرمجة المواقع الإلكترونية بأنواعها</text>
+      <text x="564" y="226"><tspan fill="#c77dff" font-weight="bold">🧠 الذكاء الاصطناعي:</tspan> مطور نموذج ذكاء اصطناعي خاص</text>
+      <text x="564" y="270"><tspan fill="#c77dff" font-weight="bold">🌍 اللغات:</tspan> العربية، الإنجليزية، الروسية، اليابانية</text>
+      <text x="564" y="312"><tspan fill="#9d4edd" font-weight="bold">🔗 الموقع الرسمي:</tspan> https://zenon90.github.io</text>
+    </g>
+  </g>
+
+  <!-- Arabic 21 Programming Languages Card (Directly Connected Below) -->
+  <g>
+    <rect x="24" y="1820" width="1152" height="335" rx="18" fill="#090014" stroke="url(#neonBorder)" stroke-width="2.2"/>
+    <path d="M 24 1838 Q 24 1820 42 1820 L 1158 1820 Q 1176 1820 1176 1838 L 1176 1872 L 24 1872 Z" fill="#240046"/>
+    <line x1="24" y1="1872" x2="1176" y2="1872" stroke="#c77dff" stroke-width="2"/>
+    <text x="1152" y="1854" text-anchor="end" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="20" font-weight="bold" fill="#e0aaff" filter="url(#glow)">
+      🔮 03 // ترسانة الـ 21 لغة برمجة التي أتقنتها
+    </text>
+    <text x="48" y="1854" font-family="monospace" font-size="14" font-weight="bold" fill="#c77dff">
+      [21/21 MASTERED]
+    </text>
+    
+        <g transform="translate(40, 1895)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">01</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">JavaScript</text>
+        </g>
+        <g transform="translate(208, 1895)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">02</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Golang</text>
+        </g>
+        <g transform="translate(376, 1895)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">03</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">MATLAB</text>
+        </g>
+        <g transform="translate(544, 1895)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">04</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Python</text>
+        </g>
+        <g transform="translate(712, 1895)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">05</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Flutter</text>
+        </g>
+        <g transform="translate(880, 1895)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">06</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Kotlin</text>
+        </g>
+        <g transform="translate(1048, 1895)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">07</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">HTML</text>
+        </g>
+        <g transform="translate(40, 1979)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">08</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Ruby</text>
+        </g>
+        <g transform="translate(208, 1979)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">09</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Swift</text>
+        </g>
+        <g transform="translate(376, 1979)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">10</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Bash</text>
+        </g>
+        <g transform="translate(544, 1979)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">11</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Rust</text>
+        </g>
+        <g transform="translate(712, 1979)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">12</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Java</text>
+        </g>
+        <g transform="translate(880, 1979)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">13</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Dart</text>
+        </g>
+        <g transform="translate(1048, 1979)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">14</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">PHP</text>
+        </g>
+        <g transform="translate(40, 2063)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">15</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">SQL</text>
+        </g>
+        <g transform="translate(208, 2063)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">16</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">C++</text>
+        </g>
+        <g transform="translate(376, 2063)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">17</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">CSS</text>
+        </g>
+        <g transform="translate(544, 2063)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">18</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">C#</text>
+        </g>
+        <g transform="translate(712, 2063)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#9d4edd" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#9d4edd"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">19</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">C</text>
+        </g>
+        <g transform="translate(880, 2063)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#7b2cbf" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#7b2cbf"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">20</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">R</text>
+        </g>
+        <g transform="translate(1048, 2063)">
+          <rect width="154" height="68" rx="12" fill="#140028" stroke="#5a189a" stroke-width="2"/>
+          <rect x="8" y="8" width="32" height="20" rx="6" fill="#5a189a"/>
+          <text x="24" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">21</text>
+          <circle cx="138" cy="18" r="5" fill="#e0aaff" opacity="0.8"/>
+          <text x="77.0" y="52" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="bold" fill="#f3d5ff">Lua</text>
+        </g>
+  </g>
+
+  <!-- Unified Footer Bar -->
+  <g transform="translate(0, 2185)">
+    <rect x="24" y="0" width="1152" height="95" rx="18" fill="#10002b" stroke="#9d4edd" stroke-width="2.2"/>
+    <circle cx="600" cy="48" r="20" fill="#000000" stroke="#e0aaff" stroke-width="2.5" filter="url(#glow)"/>
+    <ellipse cx="600" cy="48" rx="52" ry="10" fill="none" stroke="#c77dff" stroke-width="1.8"/>
+    <text x="290" y="53" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#e0aaff">
+      ALL RIGHTS RESERVED ZENON 90 ®
+    </text>
+    <text x="910" y="55" text-anchor="middle" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="18" font-weight="bold" fill="#e0aaff">
+      جميع الحقوق محفوظة zenon 90 ®
+    </text>
+  </g>
+</svg>
